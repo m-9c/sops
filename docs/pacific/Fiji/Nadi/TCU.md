@@ -106,8 +106,20 @@ Voiceless for all aircraft:
 - With ADES **NFFN**; and
 - Assigned `A070`; and
 - When **Runway 02** is in use for arrivals:
-	- Tracking from **AGTOS**, **AGTAG**, **VIBEX**, **TUTMU** or **AGUTA** DCT **PATLA**; or
-	- Tracking from **BEGIT**, **ISMOP**, **GUSOS**, **PAGBO**, **TARON**, **KALPO** or **BEDOK** DCT **NN VOR**.
+	- Tracking *from* any of the following points, DCT **PATLA** or **MIKAX**;
+    	- **AGTOS**
+    	- **AGTAG**
+    	- **VIBEX**
+    	- **TUTMU**
+    	- **AGUTA**; or
+	- Tracking *from* any of the following points, DCT **NN VOR**;
+    	- **BEGIT**
+    	- **ISMOP**
+    	- **GUSOS**
+    	- **PAGBO**
+    	- **TARON**
+    	- **KALPO**
+    	- **BEDOK**; or
 - When **Runway 20** is in use for arrivals:
 	- Assigned a STAR.
 
